@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "cookie-parse": "^0.4.0",
+    "mongodb": "^7.2.0"
+  }
+}
